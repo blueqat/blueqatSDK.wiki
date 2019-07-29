@@ -1,6 +1,6 @@
-* Blueqat 0.3.8
-** Release date: 2019 Jul. 29
-** New features
+# Blueqat 0.3.8
+## Release date: 2019 Jul. 29
+## New features
 - qgate backend (Thanks to Morino san): New backend for [qgate](https://github.com/shinmorino/qgate).
 qgate is required for this backend.
 Usage: `Circuit().h[:10].run(backend='qgate', shots=1000)` or `Circuit().h[:10].run(backend='qgate', runtime='cuda', shots=1000)`
