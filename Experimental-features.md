@@ -37,3 +37,15 @@ def foo(c, arg):
     pass
 BlueqatGlobalSetting.register_macro('foo', foo)
 ```
+
+# experimental.vqe
+### Branch: vqe-experimental
+### Release: None
+
+Enhanced blueqat.vqe module. It will replace current blueqat.vqe module.
+
+Planned features:
+- [x] Sampler with run options likes backend selection.
+- [ ] Picklabel objective function for multiprocessing.
+- [ ] Better Hamiltonian separation strategy.
+- [ ] Refactoring for giving additional information (likes molecular data) to optimizer.
