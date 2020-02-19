@@ -45,8 +45,23 @@ BlueqatGlobalSetting.register_macro('foo', foo)
 Enhanced blueqat.vqe module. It will replace current blueqat.vqe module.
 
 Planned features:
-- [ ] Sampler with run options likes backend selection.
-- [ ] Picklabel objective function for multiprocessing.
+- [x] Picklabel objective function for multiprocessing.
 - [ ] Better Hamiltonian separation strategy.
+    - [x] Simple Hamiltonian separation strategy.
 - [ ] Refactoring for giving additional information (likes molecular data) to optimizer.
-- [ ] Improvement performance of probability calculation from statevector.
+- [ ] ~Improvement performance of probability calculation from statevector.~ Sampler and expect function will be merged after refactoring.
+- [x] ~Sampler with run options likes backend selection.~ Sampler and expect function will be merged after refactoring.
+- [ ] Sampler & expect calculator interface.
+
+# experimental.pauli
+### Branch: vqe-experimental
+### Release: None
+
+Modifications accompanied with vqe module.
+
+- [x] Picklable time evolution object
+- [ ] Controlled time evolution
+- [ ] Use `typing.NamedTuple`
+- [ ] Change algorithm for `is_commutable`
+- [ ] Add function to get pauli string
+- [ ] Add function to trim small terms
