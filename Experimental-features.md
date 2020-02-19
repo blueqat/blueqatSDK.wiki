@@ -49,8 +49,10 @@ Planned features:
 - [ ] Better Hamiltonian separation strategy.
     - [x] Simple Hamiltonian separation strategy.
 - [ ] Refactoring for giving additional information (likes molecular data) to optimizer.
-- [ ] ~Improvement performance of probability calculation from statevector.~ Sampler and expect function will be merged after refactoring.
-- [x] ~Sampler with run options likes backend selection.~ Sampler and expect function will be merged after refactoring.
+- [ ] ~Improvement performance of probability calculation from statevector.~
+    - Sampler and expect function will be merged after refactoring.
+- [x] ~Sampler with run options likes backend selection.~
+    - Sampler and expect function will be merged after refactoring.
 - [ ] Sampler & expect calculator interface.
 
 # experimental.pauli
