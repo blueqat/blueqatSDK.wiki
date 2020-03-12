@@ -38,6 +38,8 @@ def foo(c, arg):
 BlueqatGlobalSetting.register_macro('foo', foo)
 ```
 
+- Circuit local macro
+
 # experimental.vqe
 ### Branch: vqe-experimental
 ### Release: None
