@@ -22,6 +22,7 @@ print(d) # => Ops(1).x[0]
 ### Release: None
 
 - circuit_to_unitary
+
 Make (numpy) unitary matrix from Circuit object.
 It's very heavy operation when n_qubits is not small.
 
