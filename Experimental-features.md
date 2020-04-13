@@ -17,6 +17,14 @@ print(c) # => Circuit(1).x[0].z[0]
 print(d) # => Ops(1).x[0]
 ```
 
+# experimental.utils
+### Branch: master
+### Release: None
+
+- circuit_to_unitary
+Make (numpy) unitary matrix from Circuit object.
+It's very heavy operation when n_qubits is not small.
+
 # experimental.macros
 ### Branch: experimental-macros
 ### Release: None
